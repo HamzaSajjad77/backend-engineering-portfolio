@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Muhammad Hamza Sajjad, backend software engineer specializing in .NET, REST APIs, SQL and ERP integrations. Available for freelance projects.">
+<title>Hamza Sajjad — Backend Software Engineer</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header">
+  <div class="shell nav">
+    <a class="brand" href="#top" aria-label="Hamza Sajjad home"><span class="monogram">HS</span><span>Hamza Sajjad<span class="brand-sub">BACKEND ENGINEER</span></span></a>
+    <nav aria-label="Main navigation"><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a></nav>
+    <a class="nav-contact" href="#contact">Contact</a>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" id="top">
+    <div class="shell hero-inner">
+      <div class="hero-copy">
+        <p class="availability"><span></span> Available for freelance projects</p>
+        <h1>Reliable backends.<br><span>Real business impact.</span></h1>
+        <p class="intro">I'm <strong>Muhammad Hamza Sajjad</strong>, a backend software engineer in Lahore, Pakistan. I build and maintain .NET APIs, integrate business systems, and make complex ERP workflows easier to operate.</p>
+        <div class="actions"><a class="btn primary" href="#work">Explore my work</a><a class="btn secondary" href="mailto:hamxasajjad7@gmail.com?subject=Freelance%20project%20inquiry">Get in touch</a></div>
+      </div>
+      <div class="hero-demo" aria-label="Illustrative API response">
+        <div class="terminal-head"><span class="term-icon">⌘</span><span>Backend engineering</span><span class="term-label">API EXAMPLE</span></div>
+        <div class="terminal-body">
+          <div class="terminal-request"><span>POST</span> /api/invoices/{id}/submit</div>
+          <pre><code><span class="brace">{</span>
+  <span class="key">"status"</span>: <span class="val">"accepted"</span>,
+  <span class="key">"total"</span>: <span class="number">148.50</span>,
+  <span class="key">"currency"</span>: <span class="val">"USD"</span>,
+  <span class="key">"gatewayReference"</span>:
+    <span class="val">"SIM-…"</span>
+<span class="brace">}</span></code></pre>
+          <div class="terminal-footer"><span class="response">200 OK</span><span>Illustrative sample · simulated gateway</span></div>
+        </div>
+        <div class="terminal-skills"><span>C#</span><span>ASP.NET Core</span><span>REST</span><span>SQL</span></div>
+      </div>
+    </div>
+    <div class="shell hero-strip">
+      <div><strong>2 years</strong><span>Professional backend experience</span></div>
+      <div><strong>ERP &amp; APIs</strong><span>Business-critical integrations</span></div>
+      <div><strong>Remote</strong><span>Available for clients worldwide</span></div>
+    </div>
+  </section>
+  <section class="section shell" id="work">
+    <div class="section-top"><div><p class="eyebrow">PROJECTS</p><h2>Selected engineering work</h2></div><p>Independent sample applications that demonstrate API design, workflow integrity and retry-safe operations. Built with synthetic data, with AI assistance.</p></div>
+    <div class="projects">
+      <article class="project">
+        <div class="project-visual invoice-visual">
+          <div class="visual-bar"><span>Invoice Gateway</span><span class="visual-pill">SIMULATION</span></div>
+          <div class="invoice-sheet">
+            <div class="invoice-title"><div><small>DEMO INVOICE</small><strong>API support</strong></div><span class="success-pill">Accepted</span></div>
+            <div class="invoice-line"><span>3 × $49.50</span><strong>$148.50</strong></div>
+            <div class="invoice-total"><span>Total (USD)</span><strong>$148.50</strong></div>
+            <div class="mini-step"><span>Created</span><i></i><span>Validated</span><i></i><span>Submitted</span></div>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-meta">ASP.NET CORE 8 · REST API</div>
+          <h3>Invoice Gateway</h3><p>A simulated invoice submission service with server-side totals, idempotent requests and an auditable lifecycle.</p>
+          <ul class="feature-list"><li>Prevent duplicate invoice creation on retry</li><li>Validate line items and calculate totals</li><li>Track acceptance, rejection and audit events</li></ul><a class="project-link" href="https://github.com/HamzaSajjad77/backend-engineering-portfolio/tree/main/src/InvoiceGateway">View Invoice Gateway source</a>
+          <details><summary>View API design</summary><div class="detail"><code>POST /api/invoices</code><br><code>POST /api/invoices/{id}/submit</code><br><code>GET /api/invoices/{id}/audit</code><p>In-memory state; mocked gateway, no external system. HTTP integration tests supplied.</p></div></details>
+        </div>
+      </article>
+      <article class="project">
+        <div class="project-visual stock-visual">
+          <div class="visual-bar"><span>Stockroom</span><span class="visual-pill">SIMULATION</span></div>
+          <div class="stock-sheet">
+            <div class="stock-title"><strong>Available inventory</strong><span>3 SKUs</span></div>
+            <div class="stock-row"><span>USB-C cable</span><div class="progress"><i style="width:95%"></i></div><strong>95</strong></div>
+            <div class="stock-row"><span>Four-port hub</span><div class="progress"><i style="width:80%"></i></div><strong>24</strong></div>
+            <div class="stock-row"><span>Laptop stand</span><div class="progress"><i style="width:50%"></i></div><strong>6</strong></div>
+            <div class="stock-foot"><span class="success-pill">Reservation confirmed</span><span>All lines checked</span></div>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-meta">ASP.NET CORE 8 · INVENTORY API</div>
+          <h3>Stockroom</h3><p>An order reservation API designed to demonstrate consistent inventory and safe state transitions under concurrent requests.</p>
+          <ul class="feature-list"><li>All-or-nothing stock reservation</li><li>Prevent overselling in a single process</li><li>Retry-safe fulfillment and cancellation</li></ul><a class="project-link" href="https://github.com/HamzaSajjad77/backend-engineering-portfolio/tree/main/src/Stockroom">View Stockroom source</a>
+          <details><summary>View API design</summary><div class="detail"><code>GET /api/stock</code><br><code>PUT /api/orders/{id}</code><br><code>POST /api/orders/{id}/fulfill</code><p>In-memory state; no live warehouse connection. Includes concurrent reservation test.</p></div></details>
+        </div>
+      </article>
+    </div>
+    <div class="source-row" id="code-samples"><div><strong>Explore the source code</strong><p>Both .NET projects, run instructions, automated HTTP test scripts and a GitHub Actions workflow.</p></div><a class="btn outline" href="https://github.com/HamzaSajjad77/backend-engineering-portfolio">View GitHub repository</a></div>
+  </section>
+  <section class="experience-band" id="experience"><div class="shell section">
+    <div class="section-top"><div><p class="eyebrow">EXPERIENCE</p><h2>Built for business systems.</h2></div><p>My professional work involves maintaining and improving the backend behind ERP workflows and integrating services that businesses rely on.</p></div>
+    <div class="experience-grid">
+      <div class="role"><span class="date">SEP 2024 – PRESENT</span><h3>Backend / .NET Developer</h3><p class="company">Scarlet IT Systems <span>· Lahore, Pakistan</span></p><ul class="feature-list"><li>Develop and maintain ERP modules covering sales, invoicing, contracts, approvals and inventory.</li><li>Build REST integrations with government, SAP and third-party systems.</li><li>Optimize complex SQL queries and stored procedures; troubleshoot authentication, data and deployment issues.</li><li>Refactor legacy .NET code and support modernization using ASP.NET Core, EF Core and React.</li></ul></div>
+      <div class="education"><p class="eyebrow">EDUCATION</p><h3>BS Information Technology</h3><p>University of the Punjab, Lahore</p><span class="date">2019 – 2024</span><hr><p class="eyebrow">WHAT I CAN HELP WITH</p><ul class="plain-list"><li>Backend API development</li><li>Bug fixes and production troubleshooting</li><li>ERP customization and integrations</li><li>SQL performance and .NET modernization</li></ul></div>
+    </div>
+  </div></section>
+  <section class="section shell" id="skills">
+    <div class="section-top"><div><p class="eyebrow">TECHNICAL SKILLS</p><h2>Tools of the trade</h2></div></div>
+    <div class="skill-grid">
+      <div class="skill-group"><h3>Backend</h3><div class="tags"><span>C#</span><span>ASP.NET Core</span><span>ASP.NET MVC</span><span>Web API</span><span>EF Core</span><span>LINQ</span><span>OOP / SOLID</span></div></div>
+      <div class="skill-group"><h3>Data &amp; integrations</h3><div class="tags"><span>SQL Server</span><span>Oracle</span><span>SQL</span><span>Stored procedures</span><span>REST APIs</span><span>JWT</span><span>Role-based authorization</span></div></div>
+      <div class="skill-group"><h3>Developer tools</h3><div class="tags"><span>Git / GitHub</span><span>Swagger</span><span>Postman</span><span>Visual Studio</span><span>SSMS</span><span>IIS</span></div></div>
+      <div class="skill-group"><h3>Frontend</h3><div class="tags"><span>JavaScript</span><span>HTML / CSS</span><span>jQuery</span><span>React</span><span>Vite</span></div></div>
+    </div>
+  </section>
+  <section class="contact-band" id="contact"><div class="shell contact-inner"><div><p class="eyebrow">LET'S WORK TOGETHER</p><h2>Need a backend developer?</h2><p>Available for remote, part-time freelance work and fixed-scope projects. Share your requirements and I'll help define the next milestone.</p></div><div class="contact-actions"><a class="btn primary" href="mailto:hamxasajjad7@gmail.com?subject=Freelance%20project%20inquiry">Send an email</a><a class="email" href="mailto:hamxasajjad7@gmail.com">hamxasajjad7@gmail.com</a><span>Lahore, Pakistan · UTC+5</span></div></div></section>
+</main>
+<footer><div class="shell footer-inner"><span>© Muhammad Hamza Sajjad</span><a href="#top">Back to top</a></div></footer>
+</body>
+</html>
