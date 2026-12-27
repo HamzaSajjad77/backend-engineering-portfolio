@@ -46,6 +46,8 @@ Contact: hamxasajjad7@gmail.com
 
 ## Portfolio website
 
-The responsive portfolio is in `docs/`. To publish it in GitHub Pages, go to Settings → Pages, select Deploy from a branch, `main`, `/docs`.
+**[Visit my live portfolio website](https://hamzasajjad77.github.io/backend-engineering-portfolio/)**
+
+The responsive portfolio is hosted on GitHub Pages from the `main` branch’s `/docs` folder.
 
 [Browse the portfolio source](docs/index.html) · [Build and test workflow](.github/workflows/ci.yml)
