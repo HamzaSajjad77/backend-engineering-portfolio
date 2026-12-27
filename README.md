@@ -1,5 +1,7 @@
 # Backend Engineering Portfolio — Muhammad Hamza Sajjad
 
+[![Build and API integration tests](https://github.com/HamzaSajjad77/backend-engineering-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/HamzaSajjad77/backend-engineering-portfolio/actions/workflows/ci.yml)
+
 Two independent ASP.NET Core 8 sample services demonstrating business workflow correctness, REST contracts and reliable integration patterns. They use synthetic data and were created with ChatGPT assistance for portfolio purposes. They are not copied from or affiliated with any employer, client, or government system.
 
 | Project | Demonstrates |
@@ -28,7 +30,7 @@ python tests/smoke.py InvoiceGateway
 python tests/smoke.py Stockroom
 ```
 
-The included GitHub Actions workflow builds and runs both suites on pushes and pull requests. Tests are supplied; execution results should be checked in Actions before claiming a passing build.
+The included GitHub Actions workflow builds and runs both suites on pushes and pull requests. Both projects passed the initial build and HTTP integration test suite. View the workflow badge for the current status.
 
 ## Design tradeoffs
 
